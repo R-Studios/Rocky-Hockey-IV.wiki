@@ -6,4 +6,4 @@ Welcome to the Rocky-Hockey-IV wiki!
 
 [Abschlussbericht II](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/Rocky_Hockey_II.pdf)
 
-[Abschlussbericht II](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/Rocky_Hockey_III.pdf)
+[Abschlussbericht III](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/Rocky_Hockey_III.pdf)
