@@ -5,7 +5,7 @@ RockyHockey
 ![RockyHockey](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/diagrams/RockyHockey.PNG)
 
 RockyHockey.Common
-![RockyHockey.Common](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/diagrams/RockyHockey.Common.PNG)
+![RockyHockey.Common](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/diagrams/RockyHockey.Common.png)
 
 RockyHockey.GoalDetectionFramework
 ![RockyHockey.GoalDetectionFramework](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/diagrams/RockyHockey.GoalDetectionFramework.PNG)
