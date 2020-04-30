@@ -1,0 +1,1 @@
+![Schaltplan](https://github.com/R-Studios/Rocky-Hockey-IV/blob/wiki-resources/Schaltplan/Schaltplan.jpg)
